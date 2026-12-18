@@ -1,0 +1,156 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/pen-tester/ontologies/2026/11/DataCenter_Cameroun_infere.owl#"
+     xml:base="http://www.semanticweb.org/pen-tester/ontologies/2026/11/DataCenter_Cameroun_infere.owl"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/pen-tester/ontologies/2026/11/DataCenter_Cameroun_infere.owl"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#GroupeElectrogene -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/datacenter-cameroun#GroupeElectrogene">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/datacenter-cameroun#SourceElectrique"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#ReseauSOCADEL -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/datacenter-cameroun#ReseauSOCADEL">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/datacenter-cameroun#SourceElectrique"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#ServeurActif -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/datacenter-cameroun#ServeurActif">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/datacenter-cameroun#ServeurPhysique"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#ServeurEnSurcharge -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/datacenter-cameroun#ServeurEnSurcharge">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/datacenter-cameroun#ServeurPhysique"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#ServeurEnSurchauffe -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/datacenter-cameroun#ServeurEnSurchauffe">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/datacenter-cameroun#ServeurPhysique"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#ServeurEnVeille -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/datacenter-cameroun#ServeurEnVeille">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/datacenter-cameroun#ServeurPhysique"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#ServeurPhysique -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/datacenter-cameroun#ServeurPhysique"/>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#ServeurRefroidissementRecommande -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/datacenter-cameroun#ServeurRefroidissementRecommande">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/datacenter-cameroun#ServeurEnSurchauffe"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#SourceElectrique -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/datacenter-cameroun#SourceElectrique"/>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#SurchauffeCauseIncertaine -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/datacenter-cameroun#SurchauffeCauseIncertaine">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/datacenter-cameroun#ServeurPhysique"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#SurchauffeParRefroidissement -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/datacenter-cameroun#SurchauffeParRefroidissement">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/datacenter-cameroun#ServeurPhysique"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#SurchauffeParSurcharge -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/datacenter-cameroun#SurchauffeParSurcharge">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/datacenter-cameroun#ServeurPhysique"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#VM -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/datacenter-cameroun#VM"/>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#VM_A_Migrer -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/datacenter-cameroun#VM_A_Migrer">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/datacenter-cameroun#VM"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#VM_Critique -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/datacenter-cameroun#VM_Critique">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/datacenter-cameroun#VM"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#VM_EnViolationAntiAffinite -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/datacenter-cameroun#VM_EnViolationAntiAffinite">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/datacenter-cameroun#VM"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#VM_Suspendable -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/datacenter-cameroun#VM_Suspendable">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/datacenter-cameroun#VM"/>
+    </owl:Class>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+

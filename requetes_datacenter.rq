@@ -1,0 +1,98 @@
+PREFIX dc: <http://www.semanticweb.org/datacenter-cameroun#>
+
+# CQ1 : Serveurs disponibles dans le Data Center
+SELECT ?serveur ?modele ?vcpuLibre ?ramLibre WHERE {
+  ?serveur a dc:ServeurActif ; dc:modele ?modele ; dc:vcpuLibre ?vcpuLibre ; dc:ramLibre ?ramLibre ;
+           dc:temperatureActuelle ?temp ; dc:seuilCritique ?seuilTemp ; dc:nbRequetes ?req ; dc:seuilRequetes ?seuilReq .
+  OPTIONAL { ?serveur dc:subitPanne ?panne }
+  FILTER (?temp <= ?seuilTemp && ?req <= ?seuilReq && !BOUND(?panne))
+}
+
+# CQ2 : Serveur possedant le plus de ressources disponibles
+SELECT ?serveur ?vcpuLibre ?ramLibre WHERE {
+  ?serveur a dc:ServeurActif ; dc:vcpuLibre ?vcpuLibre ; dc:ramLibre ?ramLibre ;
+           dc:temperatureActuelle ?temp ; dc:seuilCritique ?seuilTemp ; dc:nbRequetes ?req ; dc:seuilRequetes ?seuilReq .
+  OPTIONAL { ?serveur dc:subitPanne ?panne }
+  FILTER (?temp <= ?seuilTemp && ?req <= ?seuilReq && !BOUND(?panne))
+}
+ORDER BY DESC(?vcpuLibre) DESC(?ramLibre)
+
+# CQ3 : Machines virtuelles hebergees sur un serveur donne (SRV_ZAM_01)
+SELECT ?vm ?service ?vcpu ?ram ?statut WHERE {
+  dc:SRV_ZAM_01 dc:hebergeVM ?vm .
+  ?vm dc:serviceHeberge ?service ; dc:vcpu ?vcpu ; dc:ram ?ram ; dc:statut ?statut .
+}
+
+# CQ4 : Serveurs en surcharge ou en surchauffe
+SELECT ?serveur ?temp ?seuilTemp ?req ?seuilReq WHERE {
+  ?serveur a dc:ServeurPhysique ; dc:temperatureActuelle ?temp ; dc:seuilCritique ?seuilTemp ;
+           dc:nbRequetes ?req ; dc:seuilRequetes ?seuilReq .
+  FILTER (?temp > ?seuilTemp || ?req > ?seuilReq)
+}
+
+# CQ5 : Serveurs actuellement en panne
+SELECT ?serveur ?panne ?typePanne WHERE {
+  ?serveur a dc:ServeurPhysique ; dc:subitPanne ?panne .
+  ?panne dc:typePanne ?typePanne .
+}
+
+# CQ6 : Machines virtuelles affectees par une panne
+SELECT ?serveur ?panne ?typePanne ?vm ?service WHERE {
+  ?serveur dc:subitPanne ?panne ; dc:hebergeVM ?vm .
+  ?panne dc:typePanne ?typePanne .
+  ?vm dc:serviceHeberge ?service .
+}
+
+# CQ7 : Serveurs cibles valides pour migrer VM_01 (capacite + anti-affinite)
+SELECT ?serveurCible ?vcpuLibre ?ramLibre WHERE {
+  dc:VM_01 dc:vcpu ?vcpuReq ; dc:ram ?ramReq .
+  ?serveurCible dc:modele ?modele ; dc:vcpuLibre ?vcpuLibre ; dc:ramLibre ?ramLibre ;
+                dc:temperatureActuelle ?temp ; dc:seuilCritique ?seuilTemp ; dc:nbRequetes ?req ; dc:seuilRequetes ?seuilReq .
+  OPTIONAL { ?serveurCible dc:subitPanne ?panne }
+  OPTIONAL { ?serveurCible dc:hebergeVM dc:VM_01 . dc:VM_01 dc:statut ?dejaPresent }
+  OPTIONAL { ?serveurCible dc:hebergeVM dc:VM_02 . dc:VM_02 dc:statut ?conflitAntiAff }
+  FILTER (?vcpuLibre >= ?vcpuReq && ?ramLibre >= ?ramReq && ?temp <= ?seuilTemp && ?req <= ?seuilReq && !BOUND(?panne) && !BOUND(?dejaPresent) && !BOUND(?conflitAntiAff))
+}
+ORDER BY DESC(?vcpuLibre)
+
+# CQ8 : Serveurs pouvant accueillir la nouvelle VM_09
+SELECT ?serveur ?vcpuLibre ?ramLibre WHERE {
+  dc:VM_09 dc:vcpu ?vcpuReq ; dc:ram ?ramReq .
+  ?serveur dc:modele ?modele ; dc:vcpuLibre ?vcpuLibre ; dc:ramLibre ?ramLibre ;
+           dc:temperatureActuelle ?temp ; dc:seuilCritique ?seuilTemp ; dc:nbRequetes ?req ; dc:seuilRequetes ?seuilReq .
+  OPTIONAL { ?serveur dc:subitPanne ?panne }
+  OPTIONAL { ?serveur dc:hebergeVM dc:VM_01 . dc:VM_01 dc:statut ?conflitAntiAff }
+  FILTER (?vcpuLibre >= ?vcpuReq && ?ramLibre >= ?ramReq && ?temp <= ?seuilTemp && ?req <= ?seuilReq && !BOUND(?panne) && !BOUND(?conflitAntiAff))
+}
+ORDER BY DESC(?vcpuLibre)
+
+# CQ9 : Actions de migration d urgence suite aux anomalies
+SELECT ?vm ?service ?serveurActuel ?temp ?req WHERE {
+  ?serveurActuel dc:hebergeVM ?vm ; dc:temperatureActuelle ?temp ; dc:seuilCritique ?seuilTemp ;
+                 dc:nbRequetes ?req ; dc:seuilRequetes ?seuilReq .
+  ?vm dc:serviceHeberge ?service .
+  FILTER (?temp > ?seuilTemp || ?req > ?seuilReq)
+}
+
+# CQ10 : Incidents et alertes declenches
+SELECT ?serveur ?alerte WHERE {
+  ?serveur dc:declencheAlerte ?alerte .
+}
+
+# CQ11 : Verification de capacite avant migration de VM_01 vers SRV_ZAM_04
+SELECT ?vcpuReq ?vcpuLibre ?ramReq ?ramLibre WHERE {
+  dc:VM_01 dc:vcpu ?vcpuReq ; dc:ram ?ramReq .
+  dc:SRV_ZAM_04 dc:vcpuLibre ?vcpuLibre ; dc:ramLibre ?ramLibre ;
+                dc:temperatureActuelle ?temp ; dc:seuilCritique ?seuilTemp ; dc:nbRequetes ?req ; dc:seuilRequetes ?seuilReq .
+  OPTIONAL { dc:SRV_ZAM_04 dc:subitPanne ?panne }
+  OPTIONAL { dc:SRV_ZAM_04 dc:hebergeVM dc:VM_02 . dc:VM_02 dc:statut ?conflit }
+  FILTER (?vcpuLibre >= ?vcpuReq && ?ramLibre >= ?ramReq && ?temp <= ?seuilTemp && ?req <= ?seuilReq && !BOUND(?panne) && !BOUND(?conflit))
+}
+
+# CQ12 : Verification du retablissement des services
+SELECT ?vm ?service ?statut ?serveurHote WHERE {
+  ?vm a dc:VM ; dc:serviceHeberge ?service ; dc:statut ?statut ; dc:estHebergeeSur ?serveurHote .
+  ?serveurHote dc:temperatureActuelle ?temp ; dc:seuilCritique ?seuilTemp ; dc:nbRequetes ?req ; dc:seuilRequetes ?seuilReq .
+  OPTIONAL { ?serveurHote dc:subitPanne ?panne }
+  FILTER (?statut = "fonctionnel" && ?temp <= ?seuilTemp && ?req <= ?seuilReq && !BOUND(?panne))
+}

@@ -1,0 +1,2359 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/datacenter-cameroun#"
+     xml:base="http://www.semanticweb.org/datacenter-cameroun"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:swrl="http://www.w3.org/2003/11/swrl#"
+     xmlns:swrlb="http://www.w3.org/2003/11/swrlb#">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/datacenter-cameroun"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#affecte -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/datacenter-cameroun#affecte">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/datacenter-cameroun#Panne"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/datacenter-cameroun#VM"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#alimentePar -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/datacenter-cameroun#alimentePar">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/datacenter-cameroun#ServeurPhysique"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/datacenter-cameroun#SourceElectrique"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#capaciteSuffisantePour -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/datacenter-cameroun#capaciteSuffisantePour">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/datacenter-cameroun#ServeurPhysique"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/datacenter-cameroun#VM"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#concerneVM -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/datacenter-cameroun#concerneVM">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/datacenter-cameroun#Migration"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/datacenter-cameroun#VM"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#contientBaie -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/datacenter-cameroun#contientBaie">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/datacenter-cameroun#estDansCube"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/datacenter-cameroun#CubeConfinement"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/datacenter-cameroun#Baie"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#contientServeur -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/datacenter-cameroun#contientServeur">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/datacenter-cameroun#estDansBaie"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/datacenter-cameroun#Baie"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/datacenter-cameroun#ServeurPhysique"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#declencheAlerte -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/datacenter-cameroun#declencheAlerte">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/datacenter-cameroun#ServeurPhysique"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/datacenter-cameroun#Alerte"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#demandePar -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/datacenter-cameroun#demandePar">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/datacenter-cameroun#VM"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/datacenter-cameroun#Client"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#doitEtreNotifieA -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/datacenter-cameroun#doitEtreNotifieA">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/datacenter-cameroun#ServeurPhysique"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/datacenter-cameroun#AdministrateurSysteme"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#estDansBaie -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/datacenter-cameroun#estDansBaie">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/datacenter-cameroun#ServeurPhysique"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/datacenter-cameroun#Baie"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#estDansCube -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/datacenter-cameroun#estDansCube">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/datacenter-cameroun#Baie"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/datacenter-cameroun#CubeConfinement"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#estEnAntiAffiniteAvec -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/datacenter-cameroun#estEnAntiAffiniteAvec">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#SymmetricProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/datacenter-cameroun#VM"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/datacenter-cameroun#VM"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#estExcluPour -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/datacenter-cameroun#estExcluPour">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/datacenter-cameroun#ServeurPhysique"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/datacenter-cameroun#VM"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#estHebergeeSur -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/datacenter-cameroun#estHebergeeSur">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/datacenter-cameroun#hebergeVM"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/datacenter-cameroun#VM"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/datacenter-cameroun#ServeurPhysique"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#hebergeVM -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/datacenter-cameroun#hebergeVM">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#InverseFunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/datacenter-cameroun#ServeurPhysique"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/datacenter-cameroun#VM"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#niveauSLA -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/datacenter-cameroun#niveauSLA">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/datacenter-cameroun#VM"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/datacenter-cameroun#ContratSLA"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#subitPanne -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/datacenter-cameroun#subitPanne">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/datacenter-cameroun#ServeurPhysique"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/datacenter-cameroun#Panne"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#surveille -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/datacenter-cameroun#surveille">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/datacenter-cameroun#OperateurNOC"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/datacenter-cameroun#ServeurPhysique"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#valideePar -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/datacenter-cameroun#valideePar">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/datacenter-cameroun#Migration"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/datacenter-cameroun#AdministrateurSysteme"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#versServeur -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/datacenter-cameroun#versServeur">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/datacenter-cameroun#Migration"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/datacenter-cameroun#ServeurPhysique"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#autonomieHeures -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/datacenter-cameroun#autonomieHeures">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/datacenter-cameroun#GroupeElectrogene"/>
+        <rdfs:range>
+            <rdfs:Datatype>
+                <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+                <owl:withRestrictions rdf:parseType="Collection">
+                    <rdf:Description>
+                        <xsd:minInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</xsd:minInclusive>
+                    </rdf:Description>
+                </owl:withRestrictions>
+            </rdfs:Datatype>
+        </rdfs:range>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#coupureReseau -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/datacenter-cameroun#coupureReseau">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/datacenter-cameroun#CubeConfinement"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#coutKWh -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/datacenter-cameroun#coutKWh">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/datacenter-cameroun#SourceElectrique"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#disponibiliteCible -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/datacenter-cameroun#disponibiliteCible">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/datacenter-cameroun#ContratSLA"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#modele -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/datacenter-cameroun#modele">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/datacenter-cameroun#ServeurPhysique"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#motif -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/datacenter-cameroun#motif">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/datacenter-cameroun#Migration"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#nbRequetes -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/datacenter-cameroun#nbRequetes">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/datacenter-cameroun#ServeurPhysique"/>
+        <rdfs:range>
+            <rdfs:Datatype>
+                <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+                <owl:withRestrictions rdf:parseType="Collection">
+                    <rdf:Description>
+                        <xsd:minInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</xsd:minInclusive>
+                    </rdf:Description>
+                </owl:withRestrictions>
+            </rdfs:Datatype>
+        </rdfs:range>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#pueDegrade -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/datacenter-cameroun#pueDegrade">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/datacenter-cameroun#CubeConfinement"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#pueNominal -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/datacenter-cameroun#pueNominal">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/datacenter-cameroun#CubeConfinement"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#ram -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/datacenter-cameroun#ram">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/datacenter-cameroun#VM"/>
+        <rdfs:range>
+            <rdfs:Datatype>
+                <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+                <owl:withRestrictions rdf:parseType="Collection">
+                    <rdf:Description>
+                        <xsd:minInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</xsd:minInclusive>
+                    </rdf:Description>
+                </owl:withRestrictions>
+            </rdfs:Datatype>
+        </rdfs:range>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#ramLibre -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/datacenter-cameroun#ramLibre">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/datacenter-cameroun#ServeurPhysique"/>
+        <rdfs:range>
+            <rdfs:Datatype>
+                <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+                <owl:withRestrictions rdf:parseType="Collection">
+                    <rdf:Description>
+                        <xsd:minInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</xsd:minInclusive>
+                    </rdf:Description>
+                </owl:withRestrictions>
+            </rdfs:Datatype>
+        </rdfs:range>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#ramTotal -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/datacenter-cameroun#ramTotal">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/datacenter-cameroun#ServeurPhysique"/>
+        <rdfs:range>
+            <rdfs:Datatype>
+                <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+                <owl:withRestrictions rdf:parseType="Collection">
+                    <rdf:Description>
+                        <xsd:minInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</xsd:minInclusive>
+                    </rdf:Description>
+                </owl:withRestrictions>
+            </rdfs:Datatype>
+        </rdfs:range>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#refroidissementLance -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/datacenter-cameroun#refroidissementLance">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/datacenter-cameroun#ServeurPhysique"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#serviceHeberge -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/datacenter-cameroun#serviceHeberge">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/datacenter-cameroun#VM"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#seuilCritique -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/datacenter-cameroun#seuilCritique">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/datacenter-cameroun#ServeurPhysique"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#seuilRequetes -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/datacenter-cameroun#seuilRequetes">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/datacenter-cameroun#ServeurPhysique"/>
+        <rdfs:range>
+            <rdfs:Datatype>
+                <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+                <owl:withRestrictions rdf:parseType="Collection">
+                    <rdf:Description>
+                        <xsd:minInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</xsd:minInclusive>
+                    </rdf:Description>
+                </owl:withRestrictions>
+            </rdfs:Datatype>
+        </rdfs:range>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#statut -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/datacenter-cameroun#statut">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/datacenter-cameroun#VM"/>
+        <rdfs:range>
+            <rdfs:Datatype>
+                <owl:oneOf>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                        <rdf:first>en_attente</rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                                <rdf:first>fonctionnel</rdf:first>
+                                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </owl:oneOf>
+            </rdfs:Datatype>
+        </rdfs:range>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#statutValidation -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/datacenter-cameroun#statutValidation">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/datacenter-cameroun#Migration"/>
+        <rdfs:range>
+            <rdfs:Datatype>
+                <owl:oneOf>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                        <rdf:first>en_attente</rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                                <rdf:first>rejetee</rdf:first>
+                                <rdf:rest>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                                        <rdf:first>validee</rdf:first>
+                                        <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                                    </rdf:Description>
+                                </rdf:rest>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </owl:oneOf>
+            </rdfs:Datatype>
+        </rdfs:range>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#stockage -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/datacenter-cameroun#stockage">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/datacenter-cameroun#ServeurPhysique"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#temperatureActuelle -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/datacenter-cameroun#temperatureActuelle">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/datacenter-cameroun#ServeurPhysique"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#temperatureCible -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/datacenter-cameroun#temperatureCible">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/datacenter-cameroun#CubeConfinement"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#temperatureExterieure -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/datacenter-cameroun#temperatureExterieure">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/datacenter-cameroun#CubeConfinement"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#typePanne -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/datacenter-cameroun#typePanne">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/datacenter-cameroun#Panne"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#vcpu -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/datacenter-cameroun#vcpu">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/datacenter-cameroun#VM"/>
+        <rdfs:range>
+            <rdfs:Datatype>
+                <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+                <owl:withRestrictions rdf:parseType="Collection">
+                    <rdf:Description>
+                        <xsd:minInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</xsd:minInclusive>
+                    </rdf:Description>
+                </owl:withRestrictions>
+            </rdfs:Datatype>
+        </rdfs:range>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#vcpuLibre -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/datacenter-cameroun#vcpuLibre">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/datacenter-cameroun#ServeurPhysique"/>
+        <rdfs:range>
+            <rdfs:Datatype>
+                <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+                <owl:withRestrictions rdf:parseType="Collection">
+                    <rdf:Description>
+                        <xsd:minInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</xsd:minInclusive>
+                    </rdf:Description>
+                </owl:withRestrictions>
+            </rdfs:Datatype>
+        </rdfs:range>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#vcpuTotal -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/datacenter-cameroun#vcpuTotal">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/datacenter-cameroun#ServeurPhysique"/>
+        <rdfs:range>
+            <rdfs:Datatype>
+                <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+                <owl:withRestrictions rdf:parseType="Collection">
+                    <rdf:Description>
+                        <xsd:minInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</xsd:minInclusive>
+                    </rdf:Description>
+                </owl:withRestrictions>
+            </rdfs:Datatype>
+        </rdfs:range>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#AdministrateurSysteme -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/datacenter-cameroun#AdministrateurSysteme">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#Alerte -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/datacenter-cameroun#Alerte">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#Baie -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/datacenter-cameroun#Baie">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/datacenter-cameroun#estDansCube"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/datacenter-cameroun#CubeConfinement"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#Client -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/datacenter-cameroun#Client">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#ContratSLA -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/datacenter-cameroun#ContratSLA">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#CubeConfinement -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/datacenter-cameroun#CubeConfinement">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#GroupeElectrogene -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/datacenter-cameroun#GroupeElectrogene">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/datacenter-cameroun#SourceElectrique"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/datacenter-cameroun#ReseauSOCADEL"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#Migration -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/datacenter-cameroun#Migration">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/datacenter-cameroun#concerneVM"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/datacenter-cameroun#VM"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#OperateurNOC -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/datacenter-cameroun#OperateurNOC">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/datacenter-cameroun#surveille"/>
+                <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/datacenter-cameroun#ServeurPhysique"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#Panne -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/datacenter-cameroun#Panne">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#ReseauSOCADEL -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/datacenter-cameroun#ReseauSOCADEL">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/datacenter-cameroun#SourceElectrique"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#ServeurActif -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/datacenter-cameroun#ServeurActif">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/datacenter-cameroun#ServeurPhysique"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/datacenter-cameroun#ServeurEnVeille"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#ServeurEnSurcharge -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/datacenter-cameroun#ServeurEnSurcharge">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/datacenter-cameroun#ServeurPhysique"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#ServeurEnSurchauffe -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/datacenter-cameroun#ServeurEnSurchauffe">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/datacenter-cameroun#ServeurPhysique"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#ServeurEnVeille -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/datacenter-cameroun#ServeurEnVeille">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/datacenter-cameroun#ServeurPhysique"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#ServeurPhysique -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/datacenter-cameroun#ServeurPhysique">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/datacenter-cameroun#alimentePar"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/datacenter-cameroun#SourceElectrique"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/datacenter-cameroun#estDansBaie"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/datacenter-cameroun#Baie"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#ServeurRefroidissementRecommande -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/datacenter-cameroun#ServeurRefroidissementRecommande">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/datacenter-cameroun#ServeurEnSurchauffe"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/datacenter-cameroun#refroidissementLance"/>
+                        <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</owl:hasValue>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/datacenter-cameroun#ServeurPhysique"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#SourceElectrique -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/datacenter-cameroun#SourceElectrique">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#SurchauffeCauseIncertaine -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/datacenter-cameroun#SurchauffeCauseIncertaine">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/datacenter-cameroun#ServeurPhysique"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#SurchauffeParRefroidissement -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/datacenter-cameroun#SurchauffeParRefroidissement">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/datacenter-cameroun#ServeurPhysique"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#SurchauffeParSurcharge -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/datacenter-cameroun#SurchauffeParSurcharge">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/datacenter-cameroun#ServeurPhysique"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#VM -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/datacenter-cameroun#VM">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/datacenter-cameroun#niveauSLA"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/datacenter-cameroun#ContratSLA"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/datacenter-cameroun#demandePar"/>
+                <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/datacenter-cameroun#Client"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/datacenter-cameroun#estHebergeeSur"/>
+                <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:maxQualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/datacenter-cameroun#ServeurPhysique"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#VM_A_Migrer -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/datacenter-cameroun#VM_A_Migrer">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/datacenter-cameroun#VM"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/datacenter-cameroun#estHebergeeSur"/>
+                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/datacenter-cameroun#ServeurEnSurcharge"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/datacenter-cameroun#VM"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#VM_Critique -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/datacenter-cameroun#VM_Critique">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/datacenter-cameroun#VM"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/datacenter-cameroun#niveauSLA"/>
+                        <owl:hasValue rdf:resource="http://www.semanticweb.org/datacenter-cameroun#SLA_Critique"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/datacenter-cameroun#VM"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#VM_EnViolationAntiAffinite -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/datacenter-cameroun#VM_EnViolationAntiAffinite">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/datacenter-cameroun#VM"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#VM_Suspendable -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/datacenter-cameroun#VM_Suspendable">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/datacenter-cameroun#VM"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/datacenter-cameroun#estHebergeeSur"/>
+                        <owl:someValuesFrom>
+                            <owl:Restriction>
+                                <owl:onProperty rdf:resource="http://www.semanticweb.org/datacenter-cameroun#estDansBaie"/>
+                                <owl:someValuesFrom>
+                                    <owl:Restriction>
+                                        <owl:onProperty rdf:resource="http://www.semanticweb.org/datacenter-cameroun#estDansCube"/>
+                                        <owl:someValuesFrom>
+                                            <owl:Restriction>
+                                                <owl:onProperty rdf:resource="http://www.semanticweb.org/datacenter-cameroun#coupureReseau"/>
+                                                <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:hasValue>
+                                            </owl:Restriction>
+                                        </owl:someValuesFrom>
+                                    </owl:Restriction>
+                                </owl:someValuesFrom>
+                            </owl:Restriction>
+                        </owl:someValuesFrom>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/datacenter-cameroun#niveauSLA"/>
+                        <owl:hasValue rdf:resource="http://www.semanticweb.org/datacenter-cameroun#SLA_Basse"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/datacenter-cameroun#VM"/>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#AdminSys_01 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/datacenter-cameroun#AdminSys_01">
+        <rdf:type rdf:resource="http://www.semanticweb.org/datacenter-cameroun#AdministrateurSysteme"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#CUBE_ZAM_01 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/datacenter-cameroun#CUBE_ZAM_01">
+        <rdf:type rdf:resource="http://www.semanticweb.org/datacenter-cameroun#CubeConfinement"/>
+        <coupureReseau rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</coupureReseau>
+        <pueDegrade rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1.72</pueDegrade>
+        <pueNominal rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1.45</pueNominal>
+        <temperatureCible rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">21.0</temperatureCible>
+        <temperatureExterieure rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">31.5</temperatureExterieure>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#Client_Administration -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/datacenter-cameroun#Client_Administration">
+        <rdf:type rdf:resource="http://www.semanticweb.org/datacenter-cameroun#Client"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#Client_Biometrie -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/datacenter-cameroun#Client_Biometrie">
+        <rdf:type rdf:resource="http://www.semanticweb.org/datacenter-cameroun#Client"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#Client_DGI -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/datacenter-cameroun#Client_DGI">
+        <rdf:type rdf:resource="http://www.semanticweb.org/datacenter-cameroun#Client"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#Client_Douanes -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/datacenter-cameroun#Client_Douanes">
+        <rdf:type rdf:resource="http://www.semanticweb.org/datacenter-cameroun#Client"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#Client_EGov -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/datacenter-cameroun#Client_EGov">
+        <rdf:type rdf:resource="http://www.semanticweb.org/datacenter-cameroun#Client"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#Client_MobileMoney -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/datacenter-cameroun#Client_MobileMoney">
+        <rdf:type rdf:resource="http://www.semanticweb.org/datacenter-cameroun#Client"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#Client_Universite -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/datacenter-cameroun#Client_Universite">
+        <rdf:type rdf:resource="http://www.semanticweb.org/datacenter-cameroun#Client"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#D1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/datacenter-cameroun#D1"/>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#D2 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/datacenter-cameroun#D2"/>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#D3 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/datacenter-cameroun#D3"/>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#GE_1000kVA -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/datacenter-cameroun#GE_1000kVA">
+        <rdf:type rdf:resource="http://www.semanticweb.org/datacenter-cameroun#GroupeElectrogene"/>
+        <autonomieHeures rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">72</autonomieHeures>
+        <coutKWh rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">185.0</coutKWh>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#NOC_01 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/datacenter-cameroun#NOC_01">
+        <rdf:type rdf:resource="http://www.semanticweb.org/datacenter-cameroun#OperateurNOC"/>
+        <surveille rdf:resource="http://www.semanticweb.org/datacenter-cameroun#SRV_ZAM_01"/>
+        <surveille rdf:resource="http://www.semanticweb.org/datacenter-cameroun#SRV_ZAM_02"/>
+        <surveille rdf:resource="http://www.semanticweb.org/datacenter-cameroun#SRV_ZAM_03"/>
+        <surveille rdf:resource="http://www.semanticweb.org/datacenter-cameroun#SRV_ZAM_04"/>
+        <surveille rdf:resource="http://www.semanticweb.org/datacenter-cameroun#SRV_ZAM_05"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#R1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/datacenter-cameroun#R1"/>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#R10b -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/datacenter-cameroun#R10b"/>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#R2a -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/datacenter-cameroun#R2a"/>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#R4 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/datacenter-cameroun#R4"/>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#R4b -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/datacenter-cameroun#R4b"/>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#R4c -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/datacenter-cameroun#R4c"/>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#R5 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/datacenter-cameroun#R5"/>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#R6 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/datacenter-cameroun#R6"/>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#R7 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/datacenter-cameroun#R7"/>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#R9 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/datacenter-cameroun#R9"/>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#Rack_A1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/datacenter-cameroun#Rack_A1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/datacenter-cameroun#Baie"/>
+        <estDansCube rdf:resource="http://www.semanticweb.org/datacenter-cameroun#CUBE_ZAM_01"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#Rack_A2 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/datacenter-cameroun#Rack_A2">
+        <rdf:type rdf:resource="http://www.semanticweb.org/datacenter-cameroun#Baie"/>
+        <estDansCube rdf:resource="http://www.semanticweb.org/datacenter-cameroun#CUBE_ZAM_01"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#Rack_B1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/datacenter-cameroun#Rack_B1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/datacenter-cameroun#Baie"/>
+        <estDansCube rdf:resource="http://www.semanticweb.org/datacenter-cameroun#CUBE_ZAM_01"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#SLA_Basse -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/datacenter-cameroun#SLA_Basse">
+        <rdf:type rdf:resource="http://www.semanticweb.org/datacenter-cameroun#ContratSLA"/>
+        <disponibiliteCible rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">99.0</disponibiliteCible>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#SLA_Critique -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/datacenter-cameroun#SLA_Critique">
+        <rdf:type rdf:resource="http://www.semanticweb.org/datacenter-cameroun#ContratSLA"/>
+        <disponibiliteCible rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">99.99</disponibiliteCible>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#SLA_Haute -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/datacenter-cameroun#SLA_Haute">
+        <rdf:type rdf:resource="http://www.semanticweb.org/datacenter-cameroun#ContratSLA"/>
+        <disponibiliteCible rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">99.9</disponibiliteCible>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#SLA_Moyenne -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/datacenter-cameroun#SLA_Moyenne">
+        <rdf:type rdf:resource="http://www.semanticweb.org/datacenter-cameroun#ContratSLA"/>
+        <disponibiliteCible rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">99.5</disponibiliteCible>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#SOCADEL_Reseau -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/datacenter-cameroun#SOCADEL_Reseau">
+        <rdf:type rdf:resource="http://www.semanticweb.org/datacenter-cameroun#ReseauSOCADEL"/>
+        <coutKWh rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">65.0</coutKWh>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#SRV_ZAM_01 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/datacenter-cameroun#SRV_ZAM_01">
+        <rdf:type rdf:resource="http://www.semanticweb.org/datacenter-cameroun#ServeurActif"/>
+        <alimentePar rdf:resource="http://www.semanticweb.org/datacenter-cameroun#SOCADEL_Reseau"/>
+        <estDansBaie rdf:resource="http://www.semanticweb.org/datacenter-cameroun#Rack_A1"/>
+        <hebergeVM rdf:resource="http://www.semanticweb.org/datacenter-cameroun#VM_01"/>
+        <hebergeVM rdf:resource="http://www.semanticweb.org/datacenter-cameroun#VM_03"/>
+        <modele>Huawei 2288H V5</modele>
+        <nbRequetes rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">12400</nbRequetes>
+        <ramLibre rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">64</ramLibre>
+        <ramTotal rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">256</ramTotal>
+        <refroidissementLance rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</refroidissementLance>
+        <seuilCritique rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">38.0</seuilCritique>
+        <seuilRequetes rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">10000</seuilRequetes>
+        <stockage rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">10.0</stockage>
+        <temperatureActuelle rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">24.5</temperatureActuelle>
+        <vcpuLibre rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">24</vcpuLibre>
+        <vcpuTotal rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">64</vcpuTotal>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#SRV_ZAM_02 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/datacenter-cameroun#SRV_ZAM_02">
+        <rdf:type rdf:resource="http://www.semanticweb.org/datacenter-cameroun#ServeurActif"/>
+        <alimentePar rdf:resource="http://www.semanticweb.org/datacenter-cameroun#SOCADEL_Reseau"/>
+        <estDansBaie rdf:resource="http://www.semanticweb.org/datacenter-cameroun#Rack_A1"/>
+        <hebergeVM rdf:resource="http://www.semanticweb.org/datacenter-cameroun#VM_02"/>
+        <hebergeVM rdf:resource="http://www.semanticweb.org/datacenter-cameroun#VM_08"/>
+        <modele>Huawei 2288H V5</modele>
+        <nbRequetes rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6200</nbRequetes>
+        <ramLibre rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">176</ramLibre>
+        <ramTotal rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">256</ramTotal>
+        <refroidissementLance rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</refroidissementLance>
+        <seuilCritique rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">38.0</seuilCritique>
+        <seuilRequetes rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">10000</seuilRequetes>
+        <stockage rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">10.0</stockage>
+        <temperatureActuelle rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">26.0</temperatureActuelle>
+        <vcpuLibre rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">44</vcpuLibre>
+        <vcpuTotal rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">64</vcpuTotal>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#SRV_ZAM_03 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/datacenter-cameroun#SRV_ZAM_03">
+        <rdf:type rdf:resource="http://www.semanticweb.org/datacenter-cameroun#ServeurActif"/>
+        <alimentePar rdf:resource="http://www.semanticweb.org/datacenter-cameroun#SOCADEL_Reseau"/>
+        <estDansBaie rdf:resource="http://www.semanticweb.org/datacenter-cameroun#Rack_A2"/>
+        <hebergeVM rdf:resource="http://www.semanticweb.org/datacenter-cameroun#VM_05"/>
+        <hebergeVM rdf:resource="http://www.semanticweb.org/datacenter-cameroun#VM_06"/>
+        <modele>Huawei 2288H V5</modele>
+        <nbRequetes rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5800</nbRequetes>
+        <ramLibre rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">32</ramLibre>
+        <ramTotal rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">128</ramTotal>
+        <refroidissementLance rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</refroidissementLance>
+        <seuilCritique rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">38.0</seuilCritique>
+        <seuilRequetes rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">10000</seuilRequetes>
+        <stockage rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">8.0</stockage>
+        <temperatureActuelle rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">39.2</temperatureActuelle>
+        <vcpuLibre rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">8</vcpuLibre>
+        <vcpuTotal rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">32</vcpuTotal>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#SRV_ZAM_04 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/datacenter-cameroun#SRV_ZAM_04">
+        <rdf:type rdf:resource="http://www.semanticweb.org/datacenter-cameroun#ServeurActif"/>
+        <alimentePar rdf:resource="http://www.semanticweb.org/datacenter-cameroun#GE_1000kVA"/>
+        <estDansBaie rdf:resource="http://www.semanticweb.org/datacenter-cameroun#Rack_B1"/>
+        <hebergeVM rdf:resource="http://www.semanticweb.org/datacenter-cameroun#VM_04"/>
+        <hebergeVM rdf:resource="http://www.semanticweb.org/datacenter-cameroun#VM_07"/>
+        <modele>Huawei 5288 V5</modele>
+        <nbRequetes rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7500</nbRequetes>
+        <ramLibre rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">256</ramLibre>
+        <ramTotal rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">512</ramTotal>
+        <refroidissementLance rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</refroidissementLance>
+        <seuilCritique rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">40.0</seuilCritique>
+        <seuilRequetes rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">10000</seuilRequetes>
+        <stockage rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">40.0</stockage>
+        <temperatureActuelle rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">23.0</temperatureActuelle>
+        <vcpuLibre rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">56</vcpuLibre>
+        <vcpuTotal rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">96</vcpuTotal>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#SRV_ZAM_05 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/datacenter-cameroun#SRV_ZAM_05">
+        <rdf:type rdf:resource="http://www.semanticweb.org/datacenter-cameroun#ServeurEnVeille"/>
+        <alimentePar rdf:resource="http://www.semanticweb.org/datacenter-cameroun#SOCADEL_Reseau"/>
+        <estDansBaie rdf:resource="http://www.semanticweb.org/datacenter-cameroun#Rack_B1"/>
+        <modele>Huawei 2288H V5</modele>
+        <nbRequetes rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</nbRequetes>
+        <ramLibre rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">256</ramLibre>
+        <ramTotal rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">256</ramTotal>
+        <refroidissementLance rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</refroidissementLance>
+        <seuilCritique rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">38.0</seuilCritique>
+        <seuilRequetes rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">10000</seuilRequetes>
+        <stockage rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">10.0</stockage>
+        <temperatureActuelle rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">22.8</temperatureActuelle>
+        <vcpuLibre rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">64</vcpuLibre>
+        <vcpuTotal rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">64</vcpuTotal>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#VM_01 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/datacenter-cameroun#VM_01">
+        <rdf:type rdf:resource="http://www.semanticweb.org/datacenter-cameroun#VM"/>
+        <demandePar rdf:resource="http://www.semanticweb.org/datacenter-cameroun#Client_DGI"/>
+        <estEnAntiAffiniteAvec rdf:resource="http://www.semanticweb.org/datacenter-cameroun#VM_02"/>
+        <niveauSLA rdf:resource="http://www.semanticweb.org/datacenter-cameroun#SLA_Critique"/>
+        <ram rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">64</ram>
+        <serviceHeberge>Portail Impôts DGI (production)</serviceHeberge>
+        <statut>fonctionnel</statut>
+        <vcpu rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">16</vcpu>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#VM_02 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/datacenter-cameroun#VM_02">
+        <rdf:type rdf:resource="http://www.semanticweb.org/datacenter-cameroun#VM"/>
+        <demandePar rdf:resource="http://www.semanticweb.org/datacenter-cameroun#Client_DGI"/>
+        <niveauSLA rdf:resource="http://www.semanticweb.org/datacenter-cameroun#SLA_Critique"/>
+        <ram rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">64</ram>
+        <serviceHeberge>Portail Impôts DGI (réplica)</serviceHeberge>
+        <statut>fonctionnel</statut>
+        <vcpu rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">16</vcpu>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#VM_03 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/datacenter-cameroun#VM_03">
+        <rdf:type rdf:resource="http://www.semanticweb.org/datacenter-cameroun#VM"/>
+        <demandePar rdf:resource="http://www.semanticweb.org/datacenter-cameroun#Client_MobileMoney"/>
+        <estEnAntiAffiniteAvec rdf:resource="http://www.semanticweb.org/datacenter-cameroun#VM_04"/>
+        <niveauSLA rdf:resource="http://www.semanticweb.org/datacenter-cameroun#SLA_Critique"/>
+        <ram rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">128</ram>
+        <serviceHeberge>Core Banking Mobile Money</serviceHeberge>
+        <statut>fonctionnel</statut>
+        <vcpu rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">24</vcpu>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#VM_04 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/datacenter-cameroun#VM_04">
+        <rdf:type rdf:resource="http://www.semanticweb.org/datacenter-cameroun#VM"/>
+        <demandePar rdf:resource="http://www.semanticweb.org/datacenter-cameroun#Client_MobileMoney"/>
+        <niveauSLA rdf:resource="http://www.semanticweb.org/datacenter-cameroun#SLA_Critique"/>
+        <ram rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">128</ram>
+        <serviceHeberge>Passerelle paiement secours</serviceHeberge>
+        <statut>fonctionnel</statut>
+        <vcpu rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">24</vcpu>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#VM_05 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/datacenter-cameroun#VM_05">
+        <rdf:type rdf:resource="http://www.semanticweb.org/datacenter-cameroun#VM"/>
+        <demandePar rdf:resource="http://www.semanticweb.org/datacenter-cameroun#Client_Biometrie"/>
+        <niveauSLA rdf:resource="http://www.semanticweb.org/datacenter-cameroun#SLA_Haute"/>
+        <ram rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">64</ram>
+        <serviceHeberge>Base de données biométrie</serviceHeberge>
+        <statut>fonctionnel</statut>
+        <vcpu rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">16</vcpu>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#VM_06 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/datacenter-cameroun#VM_06">
+        <rdf:type rdf:resource="http://www.semanticweb.org/datacenter-cameroun#VM"/>
+        <demandePar rdf:resource="http://www.semanticweb.org/datacenter-cameroun#Client_Administration"/>
+        <niveauSLA rdf:resource="http://www.semanticweb.org/datacenter-cameroun#SLA_Moyenne"/>
+        <ram rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">32</ram>
+        <serviceHeberge>Messagerie administrative</serviceHeberge>
+        <statut>fonctionnel</statut>
+        <vcpu rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">8</vcpu>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#VM_07 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/datacenter-cameroun#VM_07">
+        <rdf:type rdf:resource="http://www.semanticweb.org/datacenter-cameroun#VM"/>
+        <demandePar rdf:resource="http://www.semanticweb.org/datacenter-cameroun#Client_Douanes"/>
+        <niveauSLA rdf:resource="http://www.semanticweb.org/datacenter-cameroun#SLA_Haute"/>
+        <ram rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">128</ram>
+        <serviceHeberge>Archivage Douanes (CAMCIS)</serviceHeberge>
+        <statut>fonctionnel</statut>
+        <vcpu rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">16</vcpu>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#VM_08 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/datacenter-cameroun#VM_08">
+        <rdf:type rdf:resource="http://www.semanticweb.org/datacenter-cameroun#VM"/>
+        <demandePar rdf:resource="http://www.semanticweb.org/datacenter-cameroun#Client_Universite"/>
+        <niveauSLA rdf:resource="http://www.semanticweb.org/datacenter-cameroun#SLA_Basse"/>
+        <ram rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">16</ram>
+        <serviceHeberge>Portail universitaire (test)</serviceHeberge>
+        <statut>fonctionnel</statut>
+        <vcpu rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</vcpu>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/datacenter-cameroun#VM_09 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/datacenter-cameroun#VM_09">
+        <rdf:type rdf:resource="http://www.semanticweb.org/datacenter-cameroun#VM"/>
+        <demandePar rdf:resource="http://www.semanticweb.org/datacenter-cameroun#Client_EGov"/>
+        <estEnAntiAffiniteAvec rdf:resource="http://www.semanticweb.org/datacenter-cameroun#VM_01"/>
+        <niveauSLA rdf:resource="http://www.semanticweb.org/datacenter-cameroun#SLA_Haute"/>
+        <ram rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">64</ram>
+        <serviceHeberge>Nouveau service E-Gov</serviceHeberge>
+        <statut>en_attente</statut>
+        <vcpu rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">16</vcpu>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // General axioms
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/datacenter-cameroun#AdministrateurSysteme"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/datacenter-cameroun#Alerte"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/datacenter-cameroun#Baie"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/datacenter-cameroun#Client"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/datacenter-cameroun#ContratSLA"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/datacenter-cameroun#CubeConfinement"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/datacenter-cameroun#Migration"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/datacenter-cameroun#OperateurNOC"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/datacenter-cameroun#Panne"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/datacenter-cameroun#ServeurPhysique"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/datacenter-cameroun#SourceElectrique"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/datacenter-cameroun#VM"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+        <owl:distinctMembers rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/datacenter-cameroun#AdminSys_01"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/datacenter-cameroun#CUBE_ZAM_01"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/datacenter-cameroun#Client_Administration"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/datacenter-cameroun#Client_Biometrie"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/datacenter-cameroun#Client_DGI"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/datacenter-cameroun#Client_Douanes"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/datacenter-cameroun#Client_EGov"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/datacenter-cameroun#Client_MobileMoney"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/datacenter-cameroun#Client_Universite"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/datacenter-cameroun#GE_1000kVA"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/datacenter-cameroun#NOC_01"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/datacenter-cameroun#Rack_A1"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/datacenter-cameroun#Rack_A2"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/datacenter-cameroun#Rack_B1"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/datacenter-cameroun#SLA_Basse"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/datacenter-cameroun#SLA_Critique"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/datacenter-cameroun#SLA_Haute"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/datacenter-cameroun#SLA_Moyenne"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/datacenter-cameroun#SOCADEL_Reseau"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/datacenter-cameroun#SRV_ZAM_01"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/datacenter-cameroun#SRV_ZAM_02"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/datacenter-cameroun#SRV_ZAM_03"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/datacenter-cameroun#SRV_ZAM_04"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/datacenter-cameroun#SRV_ZAM_05"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/datacenter-cameroun#VM_01"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/datacenter-cameroun#VM_02"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/datacenter-cameroun#VM_03"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/datacenter-cameroun#VM_04"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/datacenter-cameroun#VM_05"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/datacenter-cameroun#VM_06"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/datacenter-cameroun#VM_07"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/datacenter-cameroun#VM_08"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/datacenter-cameroun#VM_09"/>
+        </owl:distinctMembers>
+    </rdf:Description>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Rules
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    <rdf:Description rdf:about="urn:swrl#s">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="urn:swrl#a">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="urn:swrl#v">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="urn:swrl#n">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="urn:swrl#m">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="urn:swrl#p">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="urn:swrl#b">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="urn:swrl#c">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="urn:swrl#d">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="urn:swrl#t">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="urn:swrl#w">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/datacenter-cameroun#ServeurEnSurchauffe"/>
+                        <swrl:argument1 rdf:resource="urn:swrl#s"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/datacenter-cameroun#refroidissementLance"/>
+                                <swrl:argument1 rdf:resource="urn:swrl#s"/>
+                                <swrl:argument2 rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</swrl:argument2>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                <rdf:first>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/datacenter-cameroun#AdministrateurSysteme"/>
+                                        <swrl:argument1 rdf:resource="urn:swrl#a"/>
+                                    </rdf:Description>
+                                </rdf:first>
+                                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/datacenter-cameroun#doitEtreNotifieA"/>
+                        <swrl:argument1 rdf:resource="urn:swrl#s"/>
+                        <swrl:argument2 rdf:resource="urn:swrl#a"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/datacenter-cameroun#ServeurEnSurchauffe"/>
+                        <swrl:argument1 rdf:resource="urn:swrl#s"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                                <swrl:classPredicate rdf:resource="http://www.semanticweb.org/datacenter-cameroun#ServeurEnSurcharge"/>
+                                <swrl:argument1 rdf:resource="urn:swrl#s"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                <rdf:first>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+                                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/datacenter-cameroun#refroidissementLance"/>
+                                        <swrl:argument1 rdf:resource="urn:swrl#s"/>
+                                        <swrl:argument2 rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</swrl:argument2>
+                                    </rdf:Description>
+                                </rdf:first>
+                                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/datacenter-cameroun#SurchauffeCauseIncertaine"/>
+                        <swrl:argument1 rdf:resource="urn:swrl#s"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/datacenter-cameroun#ServeurEnSurchauffe"/>
+                        <swrl:argument1 rdf:resource="urn:swrl#s"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                                <swrl:classPredicate rdf:resource="http://www.semanticweb.org/datacenter-cameroun#ServeurEnSurcharge"/>
+                                <swrl:argument1 rdf:resource="urn:swrl#s"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                <rdf:first>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+                                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/datacenter-cameroun#refroidissementLance"/>
+                                        <swrl:argument1 rdf:resource="urn:swrl#s"/>
+                                        <swrl:argument2 rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrl:argument2>
+                                    </rdf:Description>
+                                </rdf:first>
+                                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/datacenter-cameroun#SurchauffeParSurcharge"/>
+                        <swrl:argument1 rdf:resource="urn:swrl#s"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/datacenter-cameroun#ServeurEnSurcharge"/>
+                        <swrl:argument1 rdf:resource="urn:swrl#s"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                                <swrl:classPredicate rdf:resource="http://www.semanticweb.org/datacenter-cameroun#VM"/>
+                                <swrl:argument1 rdf:resource="urn:swrl#v"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/datacenter-cameroun#estExcluPour"/>
+                        <swrl:argument1 rdf:resource="urn:swrl#s"/>
+                        <swrl:argument2 rdf:resource="urn:swrl#v"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/datacenter-cameroun#ServeurEnSurchauffe"/>
+                        <swrl:argument1 rdf:resource="urn:swrl#s"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                                <swrl:classPredicate rdf:resource="http://www.semanticweb.org/datacenter-cameroun#VM"/>
+                                <swrl:argument1 rdf:resource="urn:swrl#v"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/datacenter-cameroun#estExcluPour"/>
+                        <swrl:argument1 rdf:resource="urn:swrl#s"/>
+                        <swrl:argument2 rdf:resource="urn:swrl#v"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/datacenter-cameroun#ServeurEnSurchauffe"/>
+                        <swrl:argument1 rdf:resource="urn:swrl#s"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/datacenter-cameroun#refroidissementLance"/>
+                                <swrl:argument1 rdf:resource="urn:swrl#s"/>
+                                <swrl:argument2 rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</swrl:argument2>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                <rdf:first>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+                                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/datacenter-cameroun#nbRequetes"/>
+                                        <swrl:argument1 rdf:resource="urn:swrl#s"/>
+                                        <swrl:argument2 rdf:resource="urn:swrl#n"/>
+                                    </rdf:Description>
+                                </rdf:first>
+                                <rdf:rest>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                        <rdf:first>
+                                            <rdf:Description>
+                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+                                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/datacenter-cameroun#seuilRequetes"/>
+                                                <swrl:argument1 rdf:resource="urn:swrl#s"/>
+                                                <swrl:argument2 rdf:resource="urn:swrl#m"/>
+                                            </rdf:Description>
+                                        </rdf:first>
+                                        <rdf:rest>
+                                            <rdf:Description>
+                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                                <rdf:first>
+                                                    <rdf:Description>
+                                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#BuiltinAtom"/>
+                                                        <swrl:builtin rdf:resource="http://www.w3.org/2003/11/swrlb#lessThanOrEqual"/>
+                                                        <swrl:arguments rdf:parseType="Collection">
+                                                            <rdf:Description rdf:about="urn:swrl#n"/>
+                                                            <rdf:Description rdf:about="urn:swrl#m"/>
+                                                        </swrl:arguments>
+                                                    </rdf:Description>
+                                                </rdf:first>
+                                                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                                            </rdf:Description>
+                                        </rdf:rest>
+                                    </rdf:Description>
+                                </rdf:rest>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/datacenter-cameroun#SurchauffeParRefroidissement"/>
+                        <swrl:argument1 rdf:resource="urn:swrl#s"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/datacenter-cameroun#ServeurPhysique"/>
+                        <swrl:argument1 rdf:resource="urn:swrl#s"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/datacenter-cameroun#subitPanne"/>
+                                <swrl:argument1 rdf:resource="urn:swrl#s"/>
+                                <swrl:argument2 rdf:resource="urn:swrl#p"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                <rdf:first>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/datacenter-cameroun#VM"/>
+                                        <swrl:argument1 rdf:resource="urn:swrl#v"/>
+                                    </rdf:Description>
+                                </rdf:first>
+                                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/datacenter-cameroun#estExcluPour"/>
+                        <swrl:argument1 rdf:resource="urn:swrl#s"/>
+                        <swrl:argument2 rdf:resource="urn:swrl#v"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/datacenter-cameroun#ServeurPhysique"/>
+                        <swrl:argument1 rdf:resource="urn:swrl#s"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                                <swrl:classPredicate rdf:resource="http://www.semanticweb.org/datacenter-cameroun#VM"/>
+                                <swrl:argument1 rdf:resource="urn:swrl#v"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                <rdf:first>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+                                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/datacenter-cameroun#vcpuLibre"/>
+                                        <swrl:argument1 rdf:resource="urn:swrl#s"/>
+                                        <swrl:argument2 rdf:resource="urn:swrl#a"/>
+                                    </rdf:Description>
+                                </rdf:first>
+                                <rdf:rest>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                        <rdf:first>
+                                            <rdf:Description>
+                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+                                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/datacenter-cameroun#vcpu"/>
+                                                <swrl:argument1 rdf:resource="urn:swrl#v"/>
+                                                <swrl:argument2 rdf:resource="urn:swrl#b"/>
+                                            </rdf:Description>
+                                        </rdf:first>
+                                        <rdf:rest>
+                                            <rdf:Description>
+                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                                <rdf:first>
+                                                    <rdf:Description>
+                                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+                                                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/datacenter-cameroun#ramLibre"/>
+                                                        <swrl:argument1 rdf:resource="urn:swrl#s"/>
+                                                        <swrl:argument2 rdf:resource="urn:swrl#c"/>
+                                                    </rdf:Description>
+                                                </rdf:first>
+                                                <rdf:rest>
+                                                    <rdf:Description>
+                                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                                        <rdf:first>
+                                                            <rdf:Description>
+                                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+                                                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/datacenter-cameroun#ram"/>
+                                                                <swrl:argument1 rdf:resource="urn:swrl#v"/>
+                                                                <swrl:argument2 rdf:resource="urn:swrl#d"/>
+                                                            </rdf:Description>
+                                                        </rdf:first>
+                                                        <rdf:rest>
+                                                            <rdf:Description>
+                                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                                                <rdf:first>
+                                                                    <rdf:Description>
+                                                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#BuiltinAtom"/>
+                                                                        <swrl:builtin rdf:resource="http://www.w3.org/2003/11/swrlb#greaterThanOrEqual"/>
+                                                                        <swrl:arguments rdf:parseType="Collection">
+                                                                            <rdf:Description rdf:about="urn:swrl#a"/>
+                                                                            <rdf:Description rdf:about="urn:swrl#b"/>
+                                                                        </swrl:arguments>
+                                                                    </rdf:Description>
+                                                                </rdf:first>
+                                                                <rdf:rest>
+                                                                    <rdf:Description>
+                                                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                                                        <rdf:first>
+                                                                            <rdf:Description>
+                                                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#BuiltinAtom"/>
+                                                                                <swrl:builtin rdf:resource="http://www.w3.org/2003/11/swrlb#greaterThanOrEqual"/>
+                                                                                <swrl:arguments rdf:parseType="Collection">
+                                                                                    <rdf:Description rdf:about="urn:swrl#c"/>
+                                                                                    <rdf:Description rdf:about="urn:swrl#d"/>
+                                                                                </swrl:arguments>
+                                                                            </rdf:Description>
+                                                                        </rdf:first>
+                                                                        <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                                                                    </rdf:Description>
+                                                                </rdf:rest>
+                                                            </rdf:Description>
+                                                        </rdf:rest>
+                                                    </rdf:Description>
+                                                </rdf:rest>
+                                            </rdf:Description>
+                                        </rdf:rest>
+                                    </rdf:Description>
+                                </rdf:rest>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/datacenter-cameroun#capaciteSuffisantePour"/>
+                        <swrl:argument1 rdf:resource="urn:swrl#s"/>
+                        <swrl:argument2 rdf:resource="urn:swrl#v"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/datacenter-cameroun#ServeurPhysique"/>
+                        <swrl:argument1 rdf:resource="urn:swrl#s"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/datacenter-cameroun#nbRequetes"/>
+                                <swrl:argument1 rdf:resource="urn:swrl#s"/>
+                                <swrl:argument2 rdf:resource="urn:swrl#n"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                <rdf:first>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+                                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/datacenter-cameroun#seuilRequetes"/>
+                                        <swrl:argument1 rdf:resource="urn:swrl#s"/>
+                                        <swrl:argument2 rdf:resource="urn:swrl#m"/>
+                                    </rdf:Description>
+                                </rdf:first>
+                                <rdf:rest>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                        <rdf:first>
+                                            <rdf:Description>
+                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#BuiltinAtom"/>
+                                                <swrl:builtin rdf:resource="http://www.w3.org/2003/11/swrlb#greaterThan"/>
+                                                <swrl:arguments rdf:parseType="Collection">
+                                                    <rdf:Description rdf:about="urn:swrl#n"/>
+                                                    <rdf:Description rdf:about="urn:swrl#m"/>
+                                                </swrl:arguments>
+                                            </rdf:Description>
+                                        </rdf:first>
+                                        <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                                    </rdf:Description>
+                                </rdf:rest>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/datacenter-cameroun#ServeurEnSurcharge"/>
+                        <swrl:argument1 rdf:resource="urn:swrl#s"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/datacenter-cameroun#ServeurPhysique"/>
+                        <swrl:argument1 rdf:resource="urn:swrl#s"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/datacenter-cameroun#temperatureActuelle"/>
+                                <swrl:argument1 rdf:resource="urn:swrl#s"/>
+                                <swrl:argument2 rdf:resource="urn:swrl#t"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                <rdf:first>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+                                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/datacenter-cameroun#seuilCritique"/>
+                                        <swrl:argument1 rdf:resource="urn:swrl#s"/>
+                                        <swrl:argument2 rdf:resource="urn:swrl#c"/>
+                                    </rdf:Description>
+                                </rdf:first>
+                                <rdf:rest>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                        <rdf:first>
+                                            <rdf:Description>
+                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#BuiltinAtom"/>
+                                                <swrl:builtin rdf:resource="http://www.w3.org/2003/11/swrlb#greaterThan"/>
+                                                <swrl:arguments rdf:parseType="Collection">
+                                                    <rdf:Description rdf:about="urn:swrl#t"/>
+                                                    <rdf:Description rdf:about="urn:swrl#c"/>
+                                                </swrl:arguments>
+                                            </rdf:Description>
+                                        </rdf:first>
+                                        <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                                    </rdf:Description>
+                                </rdf:rest>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/datacenter-cameroun#ServeurEnSurchauffe"/>
+                        <swrl:argument1 rdf:resource="urn:swrl#s"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/datacenter-cameroun#hebergeVM"/>
+                        <swrl:argument1 rdf:resource="urn:swrl#s"/>
+                        <swrl:argument2 rdf:resource="urn:swrl#v"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/datacenter-cameroun#hebergeVM"/>
+                                <swrl:argument1 rdf:resource="urn:swrl#s"/>
+                                <swrl:argument2 rdf:resource="urn:swrl#w"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                <rdf:first>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/datacenter-cameroun#estEnAntiAffiniteAvec"/>
+                                        <swrl:argument1 rdf:resource="urn:swrl#v"/>
+                                        <swrl:argument2 rdf:resource="urn:swrl#w"/>
+                                    </rdf:Description>
+                                </rdf:first>
+                                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/datacenter-cameroun#VM_EnViolationAntiAffinite"/>
+                        <swrl:argument1 rdf:resource="urn:swrl#v"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/datacenter-cameroun#hebergeVM"/>
+                        <swrl:argument1 rdf:resource="urn:swrl#s"/>
+                        <swrl:argument2 rdf:resource="urn:swrl#w"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/datacenter-cameroun#estEnAntiAffiniteAvec"/>
+                                <swrl:argument1 rdf:resource="urn:swrl#w"/>
+                                <swrl:argument2 rdf:resource="urn:swrl#v"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/datacenter-cameroun#estExcluPour"/>
+                        <swrl:argument1 rdf:resource="urn:swrl#s"/>
+                        <swrl:argument2 rdf:resource="urn:swrl#v"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/datacenter-cameroun#subitPanne"/>
+                        <swrl:argument1 rdf:resource="urn:swrl#s"/>
+                        <swrl:argument2 rdf:resource="urn:swrl#p"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/datacenter-cameroun#hebergeVM"/>
+                                <swrl:argument1 rdf:resource="urn:swrl#s"/>
+                                <swrl:argument2 rdf:resource="urn:swrl#v"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/datacenter-cameroun#affecte"/>
+                        <swrl:argument1 rdf:resource="urn:swrl#p"/>
+                        <swrl:argument2 rdf:resource="urn:swrl#v"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
